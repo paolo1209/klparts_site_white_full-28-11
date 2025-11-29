@@ -1,0 +1,1 @@
+<?php require_once __DIR__.'/../../lib/helpers.php'; ensure_session(); unset($_SESSION['user']); header('Location: '.url('index.php')); ?>
